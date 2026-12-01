@@ -6,6 +6,7 @@ import Chekout from './Pages/Chekout'
 import ProductDetail from './Pages/ProductDetail'
 import Navbar from './ComPonents/Navbar'
 import Footur from './ComPonents/Footur'
+import Productdetail2 from './Pages/Productdetail2';
 const App = () => {
   return (
   <>
@@ -19,7 +20,7 @@ const App = () => {
     <Route path="/cart" element={<Cart/>}/>
     <Route path="/chekout" element={<Chekout/>}/>
     <Route path="/orderconformation" element={<Orderconformation/>}/>
-    
+    <Route path="/productdetails2/:id"  element={<Productdetail2/>}/>
      </Routes>
      <Footur/>
     
