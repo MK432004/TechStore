@@ -9,7 +9,7 @@ const Productdetail2 = () => {
     useEffect(()=>{
       setProduct( initialProducts.find((data)=>data.id== id))
     } , [id]);
-    console.log("may product", product)
+    
   return (
     <>
     <div className=" container mx-auto px-4 md:px-8 bg-gray-900 min-h-screen rounded-2xl shadow 2xl my-8 p-6 md:p-12 border-gray-800  ">
@@ -20,7 +20,12 @@ const Productdetail2 = () => {
       </button></Link>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-1  ">
         <div className=" w-full ">
-          <img  src={product.image} alt={product.name} className=" w-[400px] h-[400px] object-cover rounded-2xl shadow  "/>
+          <img src={product.image} alt={product.name} className=" w-[400px] h-[400px]  object-cover rounded-2xl shadow-2xl shadow-gray-950/50 border-4 border-gray-800 "/>
+        </div>
+        <div className=" flex flex-col justify-between ">
+          <div> 
+            <h1 className="text-4xl font-extrabold text-white mb-4 leading-tight tracking-tighter  ">{product.name}</h1>
+          </div>
         </div>
       </div>
       </div> 
